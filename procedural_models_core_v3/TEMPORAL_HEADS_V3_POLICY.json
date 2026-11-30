@@ -1,0 +1,20 @@
+{
+  "format": "CORE_V3_TEMPORAL_HEADS_POLICY_V3",
+  "active": false,
+  "feature_shape": [8,384],
+  "head_sizes": {"verb":24,"noun":74,"action":320},
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "batch_size": 32,
+  "max_epochs": 30,
+  "early_stopping_patience": 5,
+  "minimum_improvement": 0.0,
+  "selection": "independent per-head VAL macro F1; fixed head vocabulary including zero-support classes",
+  "loss": "all heads: locked clipped inverse-sqrt TRAIN-only weighted cross entropy",
+  "sampling": "ordinary seeded shuffled batches; action eligible samples only; no balanced sampler",
+  "smoke": {"train_instances_per_head":16,"val_instances":8,"batch_size":4,"optimizer_updates_per_head":2},
+  "outputs": "classifier_runs_v3_temporal",
+  "evaluation": "read-only; JSON to stdout only"
+}

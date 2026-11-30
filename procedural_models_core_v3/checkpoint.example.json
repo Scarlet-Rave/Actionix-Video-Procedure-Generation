@@ -1,0 +1,22 @@
+{
+  "architecture": "VideoMAE-S/16",
+  "format": "transformers-VideoMAEModel-encoder-v1",
+  "weights_file": "encoder.safetensors",
+  "weights_sha256": "REPLACE_WITH_VERIFIED_LOCAL_SHA256",
+  "mean": [0.5, 0.5, 0.5],
+  "std": [0.5, 0.5, 0.5],
+  "config": {
+    "hidden_size": 384,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 6,
+    "intermediate_size": 1536,
+    "image_size": 224,
+    "patch_size": 16,
+    "tubelet_size": 2,
+    "num_frames": 16,
+    "layer_norm_eps": 0.000001,
+    "qkv_bias": true,
+    "use_mean_pooling": true
+  },
+  "note": "Example only, not an installed model or ready checkpoint. Preprocessing must be verified against the chosen pretrained checkpoint before any extraction. Official unconverted .pth weights require an explicit audited encoder conversion."
+}

@@ -1,0 +1,5 @@
+# Runtime manifests verify source bytes. Preserve the original line endings.
+backend/app/**/*.py -text
+backend/CORE_*.json -text
+procedural_models_core_v3/*.py -text
+procedural_models_core_v3/*.json -text

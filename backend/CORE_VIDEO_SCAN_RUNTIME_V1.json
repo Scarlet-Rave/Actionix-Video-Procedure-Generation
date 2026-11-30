@@ -1,0 +1,19 @@
+{
+  "format": "CORE_VIDEO_SCAN_RUNTIME_V1",
+  "version": "1.0.0",
+  "window_seconds": 2,
+  "default_stride_seconds": 1,
+  "max_windows": 10000,
+  "artifacts": {
+    "backend/app/services/video_scan.py": "285acee04ea2500b5b236884462823b7255aeeb3cbcc52d6527518eff665713e",
+    "backend/app/schemas/video_scan.py": "c0baf2e624834e2bdbae4f48019d103180edd392a1a4d4add7668a2397c7a784",
+    "backend/app/services/recognition_service.py": "88521efae338f276897167962f04b58d02f1c1e666c13880ff845c5af5cf280a",
+    "backend/app/services/recognition_worker.py": "fab929c7a007415f9786f207995ac4ee874f2845e48fc10d1620ec2b8dc60bab",
+    "backend/app/routers/recognition.py": "cb7f97bfbdfe36a2a9ead498ff1b74f7a8ed30ff9d2cffca01d1cbb42b0ed3ef",
+    "backend/app/schemas/recognition.py": "869685a11d37c5cc8d1853188ba3c3e7249b716f9a414066ecff55c8f8357518",
+    "backend/CORE_VIDEO_CLIP_RUNTIME_V1.json": "6f38636eb712fc89d8f724772cd4e70823100579bc3f3767be7115d62a9156bd",
+    "backend/CORE_BEST_HEAD_RUNTIME_V1.json": "f5f4be77f146d11b84030deeb49c93db62be35b776acf29e31f557872ef07fc8",
+    "procedural_models_core_v3/CONFIG.json": "13b0dc4a8967dd3712f2d0e10a7461eaab38d7eb243ad71b3f2a9ef36b30bbdd"
+  }
+}
+

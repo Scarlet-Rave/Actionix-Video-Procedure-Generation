@@ -1,0 +1,34 @@
+{
+  "artifacts": {
+    "backend/CORE_BEST_HEAD_RUNTIME_V1.json": "f5f4be77f146d11b84030deeb49c93db62be35b776acf29e31f557872ef07fc8",
+    "backend/app/services/video_clip_engine.py": "610a5e00619092d5de5c0ef754c7e909f30482120bb386dac3b6609c481c4e48",
+    "backend/app/services/video_clip_features.py": "591a329a8a2421417ebeb1521a8313602eecacc14cb076d8c6ebc49531f4cb17",
+    "procedural_models_core_v3/CONFIG.json": "13b0dc4a8967dd3712f2d0e10a7461eaab38d7eb243ad71b3f2a9ef36b30bbdd",
+    "procedural_models_core_v3/SPATIOTEMPORAL_FULL_POLICY.json": "db3317a1897e48b56e6001b545b6eb5ff403086c3cbbcc9b4f12ee520c7ee61f",
+    "procedural_models_core_v3/assembly_dataset.py": "2e872de6dc2e37d54f76b1f3aaa535c78e8be2da09619df4e996d6b4a3731f22",
+    "procedural_models_core_v3/checkpoint_preprocessing.py": "1ef54edf72e722b9e9f7f1f9fbaac8fd87122535b545e43c51f3bfa245ca52e9",
+    "procedural_models_core_v3/checkpoints/videomae-small-finetuned-ssv2/config.json": "b83c728afd6ae7e74e1914087ef9d9818acbec66fba0d312a194780d6c9eda71",
+    "procedural_models_core_v3/checkpoints/videomae-small-finetuned-ssv2/preprocessor_config.json": "c3aa722f22a7ff0d234d407862025fe47672f74f46f92c91f757f7a7354107c2",
+    "procedural_models_core_v3/checkpoints/videomae-small-finetuned-ssv2/pytorch_model.bin": "e3a1aa3caef3828c9c3bc3240f7d2023d037962c0952db6d702779d05bbe5e09",
+    "procedural_models_core_v3/integrity.py": "8414f673777898f4997614c65b11e693c0bc052f91ebe0671567ff04acf3119d",
+    "procedural_models_core_v3/spatiotemporal_videomae.py": "8d482bf89355c7ad276c90a95eec4f6a5b99ff60fc97bb27b0a58dd78cc6256b",
+    "procedural_models_core_v3/temporal_videomae.py": "cc0c9ca56c034eb16d182a0bda6cbf1d10524021fa5703b813b1b7e7d8628bc0",
+    "procedural_models_core_v3/videomae_model.py": "9d5cebe19c3674a163bb771dfad31e2f733d99c661042750e843a3ce37ff149b"
+  },
+  "batch_size": 1,
+  "format": "CORE_VIDEO_CLIP_RUNTIME_V1",
+  "frames": 16,
+  "geometry": [
+    8,
+    14,
+    14,
+    384
+  ],
+  "pooling": "independent direct hidden-token reductions; exact 7x7 quadrants",
+  "recognition_runtime_manifest_sha256": "f5f4be77f146d11b84030deeb49c93db62be35b776acf29e31f557872ef07fc8",
+  "reconstruction": {
+    "atol": 1e-06,
+    "rtol": 1e-05
+  },
+  "version": "1.0.0"
+}

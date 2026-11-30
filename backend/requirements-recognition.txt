@@ -1,0 +1,7 @@
+-r requirements.txt
+
+# Install an OS- and GPU-compatible PyTorch build separately.
+# These library versions come from the project dependency inventory.
+numpy==2.4.6
+safetensors==0.8.0
+transformers==4.38.2

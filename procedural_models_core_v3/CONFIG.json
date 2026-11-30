@@ -1,0 +1,93 @@
+{
+  "generation": "FYP-PIPELINE-CORE-V3-ASSEMBLY101",
+  "active": false,
+  "dataset": "Assembly101",
+  "selected_view": "C10095_rgb",
+  "annotation_fps": 30,
+  "annotation_interval": "[start_frame/30, end_frame/30)",
+  "fine_classes": {
+    "verb": 24,
+    "noun": 90,
+    "action": 1380
+  },
+  "coarse_classes": 202,
+  "coarse_background_internal_id": 0,
+  "coarse_action_offset": 1,
+  "backbone": {
+    "name": "VideoMAE-S/16",
+    "hidden_size": 384,
+    "num_hidden_layers": 12,
+    "num_attention_heads": 6,
+    "intermediate_size": 1536,
+    "image_size": 224,
+    "patch_size": 16,
+    "tubelet_size": 2,
+    "num_frames": 16,
+    "layer_norm_eps": 1e-06,
+    "qkv_bias": true,
+    "use_mean_pooling": true,
+    "freeze": true,
+    "local_checkpoint": "checkpoints\\videomae-small-finetuned-ssv2",
+    "checkpoint_sha256": "e3a1aa3caef3828c9c3bc3240f7d2023d037962c0952db6d702779d05bbe5e09",
+    "allow_random_backbone": false,
+    "allow_download": false,
+    "checkpoint_files_sha256": {
+      "config.json": "b83c728afd6ae7e74e1914087ef9d9818acbec66fba0d312a194780d6c9eda71",
+      "preprocessor_config.json": "c3aa722f22a7ff0d234d407862025fe47672f74f46f92c91f757f7a7354107c2",
+      "pytorch_model.bin": "e3a1aa3caef3828c9c3bc3240f7d2023d037962c0952db6d702779d05bbe5e09"
+    }
+  },
+  "clips": {
+    "seconds": 2.0,
+    "feature_hop_seconds": 0.5,
+    "frames": 16,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "preprocessing": {
+      "source": "local_checkpoint",
+      "augmentation": "none",
+      "deterministic_train": true,
+      "deterministic_val": true
+    }
+  },
+  "laptop": {
+    "batch_size": 1,
+    "num_workers": 0,
+    "parameters_dtype": "float32",
+    "cuda_autocast_dtype": "float16",
+    "device_default": "cpu"
+  },
+  "temporal": {
+    "architecture": "MS-TCN++",
+    "input_dim": 384,
+    "channels": 64,
+    "prediction_layers": 6,
+    "refinement_layers": 6,
+    "refinement_stages": 3,
+    "outputs": 203,
+    "dropout": 0.5
+  },
+  "fusion": {
+    "action_log_weight": 1.0,
+    "verb_log_weight": 1.0,
+    "noun_log_weight": 1.0,
+    "tie_break": "smallest official action ID",
+    "coarse_to_fine_aliases": false
+  },
+  "policy": {
+    "seed": 42,
+    "train_split": "train",
+    "selection_split": "val",
+    "test_usage": "ownership only; excluded from fitting and selection",
+    "qwen_role": "later language generation from committed structured predictions only",
+    "custom_ontology": false
+  }
+}

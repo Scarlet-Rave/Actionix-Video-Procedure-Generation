@@ -1,0 +1,20 @@
+{
+  "format": "CORE_V3_SPATIOTEMPORAL_VIDEOMAE_FULL_V1",
+  "version": "1.0.0",
+  "active": false,
+  "counts": {"train":8417,"val":3493},
+  "expected_shape": [8,2,2,384],
+  "dtype": "float32",
+  "cache_directory": "feature_caches/videomae_spatiotemporal_full",
+  "recovery_directory": "spatiotemporal_full_recovery",
+  "batch_size": 1,
+  "frozen_encoder": true,
+  "representation": "unchanged spatiotemporal_videomae.SpatiotemporalVideoMAE; exact7x7 quadrants; FP32 [8,2,2,384]",
+  "reconstruction": {"rtol":0.00001,"atol":0.000001},
+  "protected_directories": ["feature_caches/videomae_full","feature_caches/videomae_pilot","feature_caches/videomae_temporal_pilot","feature_caches/videomae_temporal_full","feature_caches/videomae_spatiotemporal_pilot","checkpoints/videomae-small-finetuned-ssv2","classifier_runs","classifier_runs_v2","classifier_runs_v3_temporal","hierarchy_audits","soft_fusion_audits"],
+  "protect_project_dev2_directories": true,
+  "selection": "exact authoritative existing FULL_PLAN.json; all TRAIN then VAL in registered order; no TEST or sampling overrides",
+  "resume": "verify final entries before skip; recover fully validated staged writes before encoder; retain failed transaction diagnostics; no automatic inference retry",
+  "training": false,
+  "classifier_execution": false
+}
