@@ -255,6 +255,7 @@ procedural_models_core_v3/videomae_model.py
 backend/.env.example
 backend/requirements-recognition.txt
 backend/requirements.txt
+docs/DETAILS.md
 docs/FILE_ALLOWLIST.txt
 docs/PUBLICATION.md
 docs/RECOGNITION_ARTIFACTS.md
