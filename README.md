@@ -6,7 +6,11 @@ Upload a video of a person performing a task. Actionix analyses the hand actions
 
 I developed this project as my Final Year Project.
 
+## Screenshots
+
 ![The Actionix upload page](docs/assets/screenshots/upload.jpg)
+
+![The Actionix procedure library](docs/assets/screenshots/library.jpg)
 
 ## Main features
 
