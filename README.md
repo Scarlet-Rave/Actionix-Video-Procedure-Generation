@@ -31,7 +31,7 @@ I developed this project as my Final Year Project.
 
 - **This is a research prototype.** In testing, it identified the exact action correctly about 19% of the time, from 320 possible actions. Always review the generated steps.
 - **The trained AI models are not included in this repository**, so video recognition does not work immediately after download. The source code is available, and the rest of the application can be set up.
-- A new installation from this repository has not been tested.
+- Installation, the library, and Word and PDF export were tested with sample data in December 2026. Video recognition was not tested, because it needs the trained models.
 
 ## Project structure
 

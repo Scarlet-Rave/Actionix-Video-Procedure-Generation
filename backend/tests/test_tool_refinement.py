@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from unittest.mock import Mock
-from app.services.pipeline.common import Ollama, PipelineError, QWEN, read, research
+from app.services.pipeline.common import Ollama, PipelineError, QWEN, read, research, research_available
 
 
 def candidate():
@@ -16,6 +16,7 @@ def candidate():
         recommended_grounding_dino_prompts=['candidate A','candidate B'])
 
 
+@unittest.skipUnless(research_available('refine_tool_identity'), 'The research scripts are not included in this repository')
 class ToolRefinementTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):cls.refine=research('refine_tool_identity')

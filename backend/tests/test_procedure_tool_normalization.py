@@ -2,7 +2,7 @@
 import copy,hashlib,json,tempfile,unittest
 from pathlib import Path
 from unittest.mock import Mock
-from app.services.pipeline.common import Ollama,DEEPSEEK,PipelineError,read
+from app.services.pipeline.common import Ollama,DEEPSEEK,PipelineError,read,research_available
 from app.services.pipeline.procedure_reasoning import normalize_tool_identity,normalized,validate,schema
 
 
@@ -56,6 +56,7 @@ class ProcedureToolNormalizationTests(unittest.TestCase):
             self.assertEqual(step[field],before['procedure_steps'][0][field])
         self.assertEqual(value['unresolved_observations'],before['unresolved_observations']);self.assertEqual(original,before)
 
+    @unittest.skipUnless(research_available('build_vlm_segment_interpretations'), 'The research scripts are not included in this repository')
     def test_real_client_preserves_raw_and_links_normalization_audit(self):
         raw=json.dumps(draft('hex wrench'),indent=2,ensure_ascii=False)
         client=Ollama();client.session.close();client.session=Mock()
@@ -69,6 +70,7 @@ class ProcedureToolNormalizationTests(unittest.TestCase):
             self.assertEqual(read(folder/'attempt_1_normalized.json'),value)
             self.assertTrue(read(folder/'inference_metadata.json')['attempts'][0]['deterministic_repair_applied'])
 
+    @unittest.skipUnless(research_available('build_generic_procedure'), 'The research scripts are not included in this repository')
     def test_post_normalization_passes_unchanged_strict_contract(self):
         original=draft('skate tool');self.assertTrue(validate(original,evidence()))
         value,_=normalize_tool_identity(original,evidence());self.assertEqual(validate(normalized(value,evidence())[0],evidence()),[])

@@ -4,7 +4,7 @@ Actionix assembles editable English and Malay procedures from task video. This s
 
 ## Configure a fresh local checkout
 
-1. Use Python 3.11, Node.js 24 and pnpm 11 as starting points from the project environment. In a fresh virtual environment, install `backend/requirements.txt`. The Python dependencies and frontend lockfile have not been installed or validated in this copy.
+1. Use Python 3.11, Node.js 24 and pnpm 11 as starting points from the project environment. In a fresh virtual environment, install `backend/requirements.txt`. The Python dependencies and frontend lockfile were installed and tested on Windows in December 2026.
 2. Create an empty local MySQL database and dedicated user. Copy `backend/.env.example` to `backend/.env` locally and fill in that account's credentials. The entry point `python -m app.init_db`, run from `backend/`, creates missing tables in the configured database. `database/schema.sql` is the checked-in reference schema and contains no seed records.
 3. From `backend/`, start `python -m uvicorn app.main:app --host 127.0.0.1 --port 8000`. Keep the job worker disabled with `ACTIONIX_PIPELINE_WORKER_ENABLED=false` for this copy. Leave `CORE_BEST_HEAD_API_ENABLED` unset in the backend process environment. The API is designed for local use. Its upload and mutation endpoints need access controls before any public deployment.
 4. From `frontend/`, copy `.env.example` to `.env` if you need to override the local defaults. Install with `pnpm install --frozen-lockfile`, then start `pnpm dev`. The frontend uses the live API and Vite defaults to port 5173. Keep secrets out of `VITE_` settings.

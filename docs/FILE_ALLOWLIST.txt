@@ -111,6 +111,7 @@ backend/app/services/pipeline/motion_segmentation.py
 backend/app/services/pipeline/object_discovery.py
 backend/app/services/pipeline/orchestrator.py
 backend/app/services/pipeline/pipeline_selection.py
+backend/app/services/pipeline/procedure_documents.py
 backend/app/services/pipeline/procedure_reasoning.py
 backend/app/services/pipeline/qwen_classification.py
 backend/app/services/pipeline/qwen_deepseek_pipeline.py
@@ -143,6 +144,7 @@ backend/app/services/video_scan.py
 backend/app/services/video_scan_runtime.py
 backend/app/services/video_thumbnail.py
 backend/tests/__init__.py
+backend/tests/test_document_export.py
 backend/tests/test_procedure_tool_normalization.py
 backend/tests/test_processing_timing.py
 backend/tests/test_semantic_consistency.py

@@ -1,11 +1,11 @@
 import hashlib
-from .common import research, save, PipelineError
+from . import procedure_documents as renderer
+from .common import save, PipelineError
 
 
 def render_procedure(source, path, folder, review_note=None):
     """Shared deterministic renderer; source is an immutable JSON snapshot."""
     folder.mkdir(parents=True, exist_ok=True)
-    renderer=research('generate_procedure_documents')
     content=renderer.blocks(source)
     for step in reversed(source['procedure_steps']):
         if step.get('instruction_ms'):

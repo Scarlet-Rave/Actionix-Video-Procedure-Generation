@@ -30,6 +30,11 @@ def research(name):
     return importlib.import_module(name)
 
 
+def research_available(*names):
+    """The research scripts are not part of the public repository."""
+    return all((EXPERIMENT_PYTHON / f'{name}.py').is_file() for name in names)
+
+
 def save(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)

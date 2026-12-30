@@ -76,8 +76,8 @@ def document_blocks(draft):
 
 
 def existing_renderer():
-    from .pipeline.common import research
-    return research('generate_procedure_documents')
+    from .pipeline import procedure_documents
+    return procedure_documents
 
 
 def render_docx(renderer,blocks,path):
