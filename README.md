@@ -35,7 +35,7 @@ I developed this project as my Final Year Project.
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Pages and buttons | `frontend/src/pages/` and `frontend/src/components/` |
 | Colours and layout | `frontend/src/styles/` |
